@@ -3492,5 +3492,25 @@ window.LIBRARY.authors = [
   {
     "id": "author-0873",
     "name": "Клейн Л.Д."
+  },
+  {
+    "id": "author-0874",
+    "name": "Рачеева Е.П."
+  },
+  {
+    "id": "author-0875",
+    "name": "Highsmith C.M., Landphair T."
+  },
+  {
+    "id": "author-0876",
+    "name": "Нехорошев Ю.И."
+  },
+  {
+    "id": "author-0877",
+    "name": "Блок А.А."
+  },
+  {
+    "id": "author-0878",
+    "name": "Круглова В.А."
   }
 ];
