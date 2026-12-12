@@ -4,8 +4,8 @@
 
 | Файл | Содержимое | Ссылка из книги |
 | --- | --- | --- |
-| `books.js` | 1 744 книг: `id`, `title`, ссылки, `notes`, `rare` | — |
-| `authors.js` | 878 написаний авторов: `id`, `name` | `authorId` |
+| `books.js` | 1 817 книг: `id`, `title`, ссылки, `notes`, `rare` | — |
+| `authors.js` | 901 написаний авторов: `id`, `name` | `authorId` |
 | `cabinets.js` | 7 мест хранения: `id`, `name` | `cabinetId` |
 | `shelves.js` | Общие полки 1–6 и «Антресоль»: `id`, `name` | `shelfId` |
 | `rows.js` | Передний и задний ряды: `id`, `name` | `rowId` |
