@@ -1,4 +1,3 @@
-/** Справочник каталога; связи заданы постоянными идентификаторами. */
 window.LIBRARY = window.LIBRARY || {};
 window.LIBRARY.series = [
   {
@@ -128,5 +127,9 @@ window.LIBRARY.series = [
   {
     "id": "series-0032",
     "name": "Художественная галерея"
+  },
+  {
+    "id": "series-0033",
+    "name": "Эврика"
   }
 ];
