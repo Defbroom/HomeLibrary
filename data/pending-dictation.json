@@ -1,14 +1,137 @@
 {
-  "sessionDate": "2026-12-14",
+  "sessionDate": "2026-12-16",
   "previousBatchCount": 0,
   "previousBatchBookIds": [],
   "nextLocation": {
     "cabinetId": "cabinet-0007",
-    "shelfId": "shelf-0005",
-    "rowId": "back",
-    "positionId": "left"
+    "shelfId": "shelf-0003",
+    "rowId": "front",
+    "positionId": "right"
   },
   "books": [],
   "nextRawSeries": null,
-  "verification": "Десятка1899–1908 проверена и внесена. Стендаль О любви зал2полка3back right; Улицкая Священный мусор зал2полка2front center; остальные8 зал2полка3back left: Дефо Робинзон Крузо второй экземпляр явно разрешен; Битов Пушкинский дом; Алешковский Ю. Кенгуру; три Веллера Легенды Арбата, Легенды Невского проспекта, Легенды разных перекрёстков (только последняя сверху); Ципоруха Первопроходцы. Русские имена на карте Евразии одним названием; Гусев Д.А. Удивительная логика. Авторы931–936 созданы, ссылки resolve.js проверены, прочих дублей нет. Новыйпакет0из10,очередьпуста,следующийID1909. Сессия продолжается, пользователь просит только показать таблицу без чтения. Сессия завершена. Пользователь удалил сегодняшнюю повторную book-1858 Новое назначение Бека; прежняя book-1590 в зале1полка4back center оставлена без изменений. ID1858 не переиспользовать. Итог86новых,1903всего,936авторов,33серии. Очередьпуста,пакет закрыт по окончании сессии."
+  "verification": "Сессия16декабря2026 завершена. Итог83новыхкарточки,1986книг967авторов33серии. ПользовательпряморазрешилотдельныйэкземплярПамятниковОтечества1986; прежняя1605неизменена. Последние1988Пушкин3тома,1989Лермонтов4тома,1990Гоголь7томоввналичии1–5,1991ПамятникиОтечества1986. Новыхдублейкромеявноразрешённогоальманаханет. Всеисходные1903книгиостались, измененытолько1689Форшполка5сверхуи1690Толстойполка5,всёостальноепрежнихкарточекнеизменно. Ссылкииуникальностьresolve.jsпроверены. Очередьпуста,новыйпакет0из10,следующийID1992. Неустановлено точноеиздание Энциклопедииздоровьяматерии ребёнка, названиесохраненоподиктовке. СоставсборниковБулгаковавnotes. Кэшcatalog-1986. Готовокпубликации.",
+  "unresolvedBooks": [],
+  "lastReviewGroups": [
+    {
+      "id": "book-1978",
+      "title": "Улыбка волчицы",
+      "authorId": "author-0469",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0002",
+      "rowId": "front",
+      "positionId": "left",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1979",
+      "title": "Раздумья",
+      "authorId": "author-0965",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0002",
+      "rowId": "front",
+      "positionId": "left",
+      "seriesId": null,
+      "notes": "Лежит горизонтально поверх стоящих книг",
+      "rare": false
+    },
+    {
+      "id": "book-1980",
+      "title": "Письма о добром и прекрасном",
+      "authorId": "author-0965",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0002",
+      "rowId": "front",
+      "positionId": "left",
+      "seriesId": null,
+      "notes": "Лежит горизонтально поверх стоящих книг",
+      "rare": false
+    },
+    {
+      "id": "book-1981",
+      "title": "Сочинения. В четырёх томах",
+      "authorId": "author-0208",
+      "cabinetId": "cabinet-0002",
+      "shelfId": "shelf-0004",
+      "rowId": "front",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "Лежит горизонтально поверх стоящих книг",
+      "rare": false
+    },
+    {
+      "id": "book-1982",
+      "title": "Убить -^--^--^-'а",
+      "authorId": "author-0966",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1983",
+      "title": "Недолгое пребывание в камере пыток. Повести и рассказы",
+      "authorId": null,
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1984",
+      "title": "Стоянка человека",
+      "authorId": "author-0893",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1985",
+      "title": "Повесть непогашенной луны",
+      "authorId": "author-0967",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1986",
+      "title": "Наш комбат",
+      "authorId": "author-0706",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "",
+      "rare": false
+    },
+    {
+      "id": "book-1987",
+      "title": "Собрание сочинений. В пяти томах",
+      "authorId": "author-0393",
+      "cabinetId": "cabinet-0007",
+      "shelfId": "shelf-0003",
+      "rowId": "back",
+      "positionId": "right",
+      "seriesId": null,
+      "notes": "В наличии тома 2, 3 и 4.",
+      "rare": false
+    }
+  ]
 }
