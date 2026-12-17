@@ -131,5 +131,9 @@ window.LIBRARY.series = [
   {
     "id": "series-0033",
     "name": "Эврика"
+  },
+  {
+    "id": "series-0034",
+    "name": "Нобелевские лауреаты"
   }
 ];
