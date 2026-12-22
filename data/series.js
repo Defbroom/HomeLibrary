@@ -167,5 +167,9 @@ window.LIBRARY.series = [
   {
     "id": "series-0042",
     "name": "Тёмная башня"
+  },
+  {
+    "id": "series-0043",
+    "name": "Пионеры-герои"
   }
 ];
