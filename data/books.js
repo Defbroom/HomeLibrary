@@ -29183,5 +29183,53 @@ window.LIBRARY.books = [
     "seriesId": null,
     "notes": "",
     "rare": false
+  },
+  {
+    "id": "book-2438",
+    "title": "Русская языковая модель мира. Материалы к словарю",
+    "authorId": "author-1184",
+    "cabinetId": "cabinet-0001",
+    "shelfId": "shelf-0005",
+    "rowId": "front",
+    "positionId": "left",
+    "seriesId": null,
+    "notes": "Лежит горизонтально поверх стоящих книг",
+    "rare": false
+  },
+  {
+    "id": "book-2439",
+    "title": "Учителю об истории русского письма",
+    "authorId": "author-1185",
+    "cabinetId": "cabinet-0001",
+    "shelfId": "shelf-0005",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "Лежит горизонтально поверх стоящих книг",
+    "rare": false
+  },
+  {
+    "id": "book-2440",
+    "title": "История русского языка",
+    "authorId": "author-1145",
+    "cabinetId": "cabinet-0001",
+    "shelfId": "shelf-0005",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "Учебник",
+    "rare": false
+  },
+  {
+    "id": "book-2441",
+    "title": "История языкознания (Донаучный период). Очерки и извлечения. Хрестоматия",
+    "authorId": null,
+    "cabinetId": "cabinet-0001",
+    "shelfId": "shelf-0005",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "Составитель: З.И. Резанова",
+    "rare": false
   }
 ];
