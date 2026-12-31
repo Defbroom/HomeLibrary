@@ -4739,5 +4739,9 @@ window.LIBRARY.authors = [
   {
     "id": "author-1185",
     "name": "Осипов Б.И."
+  },
+  {
+    "id": "author-1186",
+    "name": "Сино Т."
   }
 ];

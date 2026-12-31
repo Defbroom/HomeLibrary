@@ -29231,5 +29231,41 @@ window.LIBRARY.books = [
     "seriesId": null,
     "notes": "Составитель: З.И. Резанова",
     "rare": false
+  },
+  {
+    "id": "book-2442",
+    "title": "Монолог фармацевта. Артбук",
+    "authorId": "author-1186",
+    "cabinetId": "cabinet-0005",
+    "shelfId": "shelf-0002",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "",
+    "rare": false
+  },
+  {
+    "id": "book-2443",
+    "title": "Таинственная история Билли Миллигана",
+    "authorId": "author-0160",
+    "cabinetId": "cabinet-0006",
+    "shelfId": "shelf-0002",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "",
+    "rare": false
+  },
+  {
+    "id": "book-2444",
+    "title": "Войны Миллигана",
+    "authorId": "author-0160",
+    "cabinetId": "cabinet-0006",
+    "shelfId": "shelf-0002",
+    "rowId": "front",
+    "positionId": "center",
+    "seriesId": null,
+    "notes": "",
+    "rare": false
   }
 ];
