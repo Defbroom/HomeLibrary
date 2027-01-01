@@ -5,13 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Домашняя библиотека</title>
   <link rel="stylesheet" href="styles.css?v=annotations-1" />
+  <link rel="stylesheet" href="library-theme.css?v=reading-room-1" />
 </head>
 <body>
   <header class="top">
-    <h1 class="eyebrow">Домашняя библиотека — <span class="count" id="count"></span></h1>
+    <div class="hero-copy">
+      <span class="hero-kicker">Личная книжная коллекция</span>
+      <h1 class="eyebrow">Домашняя библиотека</h1>
+      <p class="hero-subtitle"><span class="hero-rule" aria-hidden="true"></span><span class="count" id="count"></span><span class="hero-divider" aria-hidden="true">·</span><span class="hero-tagline">Ваши книги, всегда под рукой</span></p>
+    </div>
+    <img class="wolf" src="library-wolf.png" alt="" decoding="async" />
   </header>
 
-  <section class="search-panel">
+  <section class="search-panel" aria-labelledby="search-heading">
+    <h2 class="search-heading" id="search-heading">Найти книгу</h2>
     <label class="search">
       <span class="visually-hidden">Поиск</span>
       <input id="query" type="search" placeholder="Название, автор, шкаф, тема или текст аннотации" autocomplete="off" />
