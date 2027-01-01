@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Домашняя библиотека</title>
-  <link rel="stylesheet" href="styles.css?v=compact-header-1" />
+  <link rel="stylesheet" href="styles.css?v=annotations-1" />
 </head>
 <body>
   <header class="top">
@@ -14,9 +14,19 @@
   <section class="search-panel">
     <label class="search">
       <span class="visually-hidden">Поиск</span>
-      <input id="query" type="search" placeholder="Название, автор или шкаф" autocomplete="off" />
+      <input id="query" type="search" placeholder="Название, автор, шкаф, тема или текст аннотации" autocomplete="off" />
     </label>
     <div class="filters" id="filters"></div>
+    <div class="annotation-toolbar">
+      <form id="tag-form" class="filter-field">
+        <label for="tag-query">Поиск по ключевым тегам</label>
+        <div class="tag-field"><input id="tag-query" list="tag-options" placeholder="Например, морфология" autocomplete="off"/><datalist id="tag-options"></datalist><button class="tag-submit" type="submit">Найти</button></div>
+      </form>
+      <label class="filter-field"><span>Вид литературы</span><select id="literature-type"><option value="">Все виды</option><option value="fiction">Художественная</option><option value="journalism">Публицистика</option><option value="science">Научная и учебная</option><option value="other">Другие</option></select></label>
+      <label class="filter-field"><span>Аннотация</span><select id="annotation-status"><option value="">Все карточки</option><option value="annotated">Есть аннотация</option><option value="review">Требует уточнения</option><option value="missing">Ещё не проверена</option></select></label>
+      <div id="active-tag" class="active-tag" aria-live="polite"></div>
+    </div>
+    <p id="annotation-count" class="annotation-count"></p>
   </section>
 
   <main id="results"></main>
@@ -29,6 +39,7 @@
   <script src="data/series.js?v=catalog-2439"></script>
   <script src="data/books.js?v=catalog-2439"></script>
   <script src="data/resolve.js?v=catalog-2439"></script>
-  <script src="app.js?v=dropdowns-1"></script>
+  <script src="data/annotations.js?v=annotations-4"></script>
+  <script src="app.js?v=annotations-4"></script>
 </body>
 </html>
